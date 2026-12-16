@@ -38,7 +38,7 @@ def call_model(state):
     order = state.get("order", {"order_id": "UNKNOWN"})
 
     # LLM 초기화
-    llm = init_chat_model(model="gpt-5-mini", temperature=0)
+    llm = init_chat_model(model="gpt-5.4-mini", temperature=0)
     llm_with_tools = llm.bind_tools([cancel_order]) # 도구 바인딩
 
     # 시스템 프롬프트는 모델이 할 일을 정확히 알려줍니다
